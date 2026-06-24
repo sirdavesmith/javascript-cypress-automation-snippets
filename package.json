@@ -17,7 +17,7 @@
     "cypress": "4.2.0"
   },
   "devDependencies": {
-    "@babel/core": "7.9.0",
+    "@babel/core": "7.29.6",
     "@babel/polyfill": "^7.8.7",
     "@babel/preset-react": "^7.9.4",
     "babel-eslint": "^10.1.0",
